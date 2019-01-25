@@ -34,7 +34,7 @@ Although it may be a good idea to remove a directory completely, but it may caus
 Pusheh::removeDir(__DIR__ . "docs");
 ```
 
-Using above method, if the directory is not empty, then it will raise an exception.
+Using above method, if the directory is not empty, then it will raise an exception and prevents from removing the directory. It will remove the directory only if it's empty.
 
 ### Symbolic links
 

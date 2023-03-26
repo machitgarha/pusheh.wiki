@@ -1,1 +1,5 @@
-When version `0.2.0` is released, this page will be completed. Wait please.
+You can use Composer:
+
+```
+composer require machitgarha/pusheh
+```
